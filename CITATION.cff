@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "An explicit inverse catenary sag formula, accurate to 6e-10"
+type: software
+authors:
+  - family-names: "Barak"
+    given-names: "Moshe"
+    orcid: "https://orcid.org/0009-0002-5772-2058"
+    affiliation: "Independent"
+doi: "10.5281/zenodo.25612369"
+url: "https://doi.org/10.5281/zenodo.25612369"
+repository-code: "https://github.com/moshe48372/catenary-sag-inverse"
+license: CC-BY-4.0
+keywords:
+  - catenary
+  - cable sag
+  - sag-tension
+  - overhead line
+  - explicit formula
+  - rational approximation
+date-released: "2026-12-24"
